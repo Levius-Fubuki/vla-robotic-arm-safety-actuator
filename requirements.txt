@@ -1,0 +1,5 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.7
+pytest>=7.0
+plotly>=5.0   # optional: only needed for `--animate` (interactive 3D HTML)
